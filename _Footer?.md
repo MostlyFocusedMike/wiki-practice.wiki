@@ -1,0 +1,1 @@
+I am the custom footer and I appear on every page
